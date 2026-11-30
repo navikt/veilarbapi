@@ -24,7 +24,7 @@ plugins {
     id ("org.openapi.generator") version "7.22.0"
     id("org.sonarqube") version "7.6.0.18749"
     id ("jacoco")
-    id("com.expediagroup.graphql") version "11.0.0"
+    id("com.expediagroup.graphql") version "11.1.0"
 }
 
 sonarqube {
