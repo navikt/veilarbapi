@@ -138,8 +138,8 @@ graphql {
 }
 
 dependencies {
-    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.0"))
-    implementation(platform("tools.jackson:jackson-bom:3.3.0"))
+    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.1"))
+    implementation(platform("tools.jackson:jackson-bom:3.3.1"))
     implementation("io.ktor:ktor-serialization-kotlinx-json:${ktor_version}")
     implementation(kotlin("stdlib"))
     implementation("org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version")
@@ -182,6 +182,6 @@ dependencies {
     testImplementation("io.ktor:ktor-server-test-host:${ktor_version}")
     implementation("io.swagger.core.v3:swagger-annotations:3.0.0")
 
-    testImplementation("org.wiremock:wiremock:3.13.2")
+    testImplementation("org.wiremock:wiremock:3.13.3")
 }
 
